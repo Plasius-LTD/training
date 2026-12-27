@@ -5,6 +5,20 @@ All notable changes to this project will be documented in this file.
 ## Unreleased
 
 - **Added**
+  - (placeholder)
+
+- **Changed**
+  - (placeholder)
+
+- **Fixed**
+  - (placeholder)
+
+- **Security**
+  - (placeholder)
+
+## [1.1.0] - 2026-12-27
+
+- **Added**
   - Optional configured concept-study assessment with full-understanding gates,
     explicit complexity/fundamentality rates and capped exact proposed gains.
     World evidence, native authority and mastery remain separate (#66).
@@ -313,3 +327,4 @@ All notable changes to this project will be documented in this file.
 [1.0.10]: https://github.com/Plasius-LTD/training/releases/tag/v1.0.10
 [1.0.11]: https://github.com/Plasius-LTD/training/releases/tag/v1.0.11
 [1.0.12]: https://github.com/Plasius-LTD/training/releases/tag/v1.0.12
+[1.1.0]: https://github.com/Plasius-LTD/training/releases/tag/v1.1.0
