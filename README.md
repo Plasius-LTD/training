@@ -24,10 +24,13 @@ new assessments while preserving accepted understanding and receipt recovery.
 The optional entry has no runtime dependencies, clocks, inference or I/O. The
 legacy root remains unchanged. [ADR0004](docs/adrs/adr-0004-concept-study-assessment.md)
 and [TDR0002](docs/tdrs/tdr-0002-concept-study-qualification.md) define its scope.
-This is a candidate API pending release: existing [training65](https://github.com/Plasius-LTD/training/issues/65)
-requires owner disposition of prospective safeguards. The
-[concrete proposal](docs/design/concept-study-release-safeguards.json) is not
-applied and makes no retrospective claim about historical releases.
+Prospective releases require enforced main CI, resolved review threads and
+main-only production publication with the named owner's approval. The user
+approved those safeguards on27December2026; the
+[recorded controls](docs/design/concept-study-release-safeguards.json) apply
+prospectively. [Training65](https://github.com/Plasius-LTD/training/issues/65)
+retains the historical evidence gap; current controls make no retrospective
+claim about old releases. Publication still uses the approved main/cd.yml path.
 
 [![npm version](https://img.shields.io/npm/v/@plasius/training.svg)](https://www.npmjs.com/package/@plasius/training)
 [![Build Status](https://img.shields.io/github/actions/workflow/status/Plasius-LTD/training/ci.yml?branch=main&label=build&style=flat)](https://github.com/Plasius-LTD/training/actions/workflows/ci.yml)

@@ -1,6 +1,6 @@
 # ADR0004: Configured concept-study eligibility and rate assessment
 
-Status: Accepted for isolated source preparation; publication remains held.
+Status: Accepted; publication requires the prospective protected release path.
 Story site2610 / Feature2604 / Epic2602; host consumer site2618.
 Inherited stored flag: harmony.actor.knowledge.enabled, verified default off.
 Implementation Task: training66.
@@ -70,7 +70,10 @@ No publication or live dependency adoption before the approved production
 workflow and exact public artifact qualification.
 
 Existing training65 records absent historic protected-merge/approval evidence.
-Do not rewrite that history or alter old tags/artifacts. Prepare a concrete
-prospective safeguard for owner review; no main/environment controls, merge or
-publication are authorised by this design alone. The source can be tested and
-reviewed while that explicit existing delivery blocker is resolved.
+Do not rewrite that history or alter old tags/artifacts. On27December2026 the
+user explicitly approved applying the concrete prospective safeguards while
+keeping the historical gap open. Main now requires exact successful CI checks
+and resolved review threads with admin enforcement; production requires the
+named zephod111r reviewer and the main branch. Record actual new source/main/CD
+and artifact evidence before closure. Those controls are current prospective
+evidence and cannot establish historical approval.

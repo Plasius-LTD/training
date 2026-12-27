@@ -31,7 +31,8 @@ Delivery: all tests/source+changed-test types/lint/build/public pack/full audit,
 all coverage metrics>=80% and every changed executable/config in real combined
 LCOV. Raise inherited weaker statement/branch floors, never lower any gate.
 README/Unreleased/ADR/TDR/results updated. Source branch CI/review before any
-merge. Publication is held for the existing training65 owner disposition and
-prospective safeguards; past controls cannot be retrospectively manufactured.
+merge. The user approved prospective safeguards on27December2026; verify them
+and the protected release path. Training65's historical gap remains open;
+past controls cannot be retrospectively manufactured.
 Site2618 retains real rules, authentic actor/evidence/native transactions and
 V08–V10/C14/C21–C22/C32 completion. All model/.90/full250ms gates unchanged.

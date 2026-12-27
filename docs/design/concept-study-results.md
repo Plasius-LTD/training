@@ -24,9 +24,9 @@ Actual installed candidate ESM/CJS consumers use released runtime0.4.0 to prepar
 and replay study then corrective concept outcomes. Existing validated Training
 mastery remains unchanged. Strict .mts/.cts and browser bundling pass; the legacy
 root gains no concept export or runtime dependency. Public documentation/legal
-files accompany the optional entry. Candidate archives retain the current
-unreleased source version for local testing only; no existing npm version is
-republished or claimed as this candidate.
+files accompany the optional entry. Candidate archives retain the base package
+version for local testing only; their bytes are not the released base package
+and will never be published under an existing npm version.
 
 These tests do not authenticate a real character or source, qualify actual MCC
 world laws/feasibility, award novel abilities, prove hosted persistence, exercise
@@ -34,10 +34,12 @@ native mastery/resources or establish language/.90/full250ms performance.
 Site2618 still owns those authorities and final accepted-outcome transactions.
 The knowledge flag remains off; no live game or production package changed here.
 
-## Release hold
+## Prospective release controls
 
-Source CI/review and existing training65 prospective safeguards require separate
-evidence before merge/publication. The concrete JSON proposal is not applied;
-no main/environment controls, old releases, tags or history were changed. A
-successful source/consumer test cannot close that governance issue. Historical
-approval gaps remain recorded and cannot be retroactively manufactured.
+The user approved prospective safeguards on27December2026, keeping training65's
+historical gap open. The main/production controls have been applied and verified
+through native GitHub readbacks: required CI from the GitHub Actions app, resolved
+review threads, admin enforcement, named production approval and main-only
+deployment. No old release, tag or artifact changed. Subsequent source/main/CD
+and public artifact qualification remain separate Task66 closure gates. Current
+controls and a successful test cannot manufacture historical approval.
