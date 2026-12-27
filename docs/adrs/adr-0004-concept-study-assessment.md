@@ -3,6 +3,7 @@
 Status: Accepted for isolated source preparation; publication remains held.
 Story site2610 / Feature2604 / Epic2602; host consumer site2618.
 Inherited stored flag: harmony.actor.knowledge.enabled, verified default off.
+Implementation Task: training66.
 
 ## Reuse and responsibility
 
@@ -37,6 +38,10 @@ and cap before converting back to the actor's safe-integer scale. This avoids
 fractional credit loss and never makes suitable practice unable to progress.
 Repeated transport must still be rejected by the host journal before assessment;
 distinct intentional experiences may reinforce under game policy.
+
+Study requires the learning facet and its prerequisite gate. Experience accepts
+witnessing/experiencing facets only and requires an observable concept, preventing
+an unobservable foundation from bypassing study admission by changing the method.
 
 The helper returns eligibility and a proposed exact-before/exact-after concept
 value, never an award, receipt, ability, personality classification, action plan

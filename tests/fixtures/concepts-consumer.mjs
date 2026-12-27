@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {createRequire} from 'node:module';
+const cjs=process.argv[2]==='cjs',require=createRequire(import.meta.url),load=name=>cjs?require(name):import(name);
+const {createTrainingConceptStudyPolicy,TRAINING_CONCEPT_KNOWLEDGE_FEATURE_FLAG_ID}=await load('@plasius/training/concepts');
+const root=await load('@plasius/training'),core=await load('@plasius/game-runtime/actors/knowledge');
+assert.equal(TRAINING_CONCEPT_KNOWLEDGE_FEATURE_FLAG_ID,'harmony.actor.knowledge.enabled');assert.equal(root.createTrainingConceptStudyPolicy,undefined);
+const policy={type:'trainingConceptPolicy',version:'1.0.0',revision:'synthetic-policy',worldId:'world',understandingCap:100,limits:{concepts:8,prerequisites:8,rates:8,requestBytes:8192},rates:[{complexity:1,fundamentality:1,witnessing:1,experiencing:2,learning:3}],concepts:[{conceptId:'delicate',revision:'1',observable:true,complexity:1,fundamentality:1,prerequisites:{conceptIds:[],numerator:0,denominator:1}}]};
+const study=createTrainingConceptStudyPolicy(JSON.stringify(policy));
+const assessment=study.assess(JSON.stringify({type:'trainingConceptStudy',version:'1.0.0',requestId:'study',actorId:'character',worldId:'world',policyRevision:'synthetic-policy',conceptId:'delicate',method:'study',facets:['witnessing','experiencing','learning'],units:1,snapshot:{actorId:'character',worldId:'world',reference:'synthetic-committed-root',revision:0,complete:true,understandingCap:100,concepts:[]}}),true);assert.equal(assessment.status,'assessed');assert.equal(assessment.gain,6);
+const mastery=root.createTrainingTrackSelection({selectionId:'selection',institutionId:'academy',leaning:'externalized',selectedTrack:'externalized',instructionAccess:'academy-specialization',techniqueMastery:'validated',updatedAtIso:'2026-01-01T00:00:00.000Z',reasonCodes:['synthetic-practice-accepted']});
+const beforeMastery=JSON.stringify(mastery),config={identity:{actorId:'character',worldId:'world',continuityRef:'private-character',pageId:'concepts',journalRef:'private-journal',sourceGeneration:1},policy:{version:'synthetic-policy',timeBasis:'world-ms',understandingCap:100,limits:{concepts:8,evidenceRefs:8,replay:8}}};
+let page=core.createActorConceptPage(config);const records=[];
+for(const [i,understanding]of [assessment.understanding,2].entries()){
+ const input={type:'actorConceptInput',version:'1.0.0',id:'input'+i,actorId:'character',worldId:'world',pageId:'concepts',expectedRevision:page.revision,parentRevision:0,at:i+1,timeBasis:'world-ms',source:{journalRef:'private-journal',generation:1,sequence:i+1,eventId:'event'+i,originRef:'private-origin'+i},operation:{kind:'understanding',conceptId:'delicate',expectedConceptRevision:i,previousUnderstanding:i===0?0:assessment.understanding,understanding,method:i===0?'study':'correction',facets:['learning'],definitionRef:'synthetic-delicate-law',evidenceIds:['evidence'+i],receiptRef:'synthetic-host-receipt'+i}};
+ const result=core.prepareActorConcepts(config,{actorId:'character',worldId:'world',revision:0},page,input);assert.equal(result.status,'prepared');page=result.page;records.push(result.record);
+}
+assert.deepEqual(core.replayActorConcepts(config,records),page);assert.equal(page.concepts.delicate.understanding,2);assert.equal(JSON.stringify(mastery),beforeMastery);assert.equal(mastery.techniqueMastery,'validated');
+console.log(JSON.stringify({format:cjs?'cjs':'esm',candidateOnly:true,releasedRuntime:'0.4.0',combinedFacetGain:assessment.gain,correctiveUnderstanding:2,masteryUnchanged:true,sourceReplay:true,modelCalls:0,nativeMccAuthorityQualified:false}));

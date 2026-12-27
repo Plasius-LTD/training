@@ -8,7 +8,14 @@
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "files": [
-    "dist"
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "docs",
+    "legal"
   ],
   "exports": {
     ".": {
@@ -16,13 +23,18 @@
       "import": "./dist/index.js",
       "require": "./dist/index.cjs"
     },
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./concepts": {
+      "types": "./dist/concepts.d.ts",
+      "import": "./dist/concepts.js",
+      "require": "./dist/concepts.cjs"
+    }
   },
   "scripts": {
     "build": "tsup",
-    "test": "vitest run",
+    "test": "vitest run && npm run test:concept-tooling",
     "test:watch": "vitest",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsc --noEmit && tsc --noEmit --project tests/tsconfig.concepts.json",
     "audit:eslint": "eslint . --max-warnings=0",
     "audit:deps": "npm ls --all --omit=optional --omit=peer > /dev/null 2>&1 || true",
     "audit:npm": "npm audit --audit-level=high --omit=dev",
@@ -32,7 +44,9 @@
     "clean": "rimraf dist",
     "test:coverage": "vitest run --coverage",
     "pack:check": "node scripts/verify-public-package.cjs",
-    "prepublishOnly": "npm run build && npm run pack:check"
+    "prepublishOnly": "npm run build && npm run pack:check",
+    "test:concept-tooling": "node --experimental-test-coverage --test-coverage-include=tsup.config.ts --test-coverage-include=vitest.config.js --test-coverage-lines=80 --test-coverage-functions=80 --test-coverage-branches=80 --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=.concept-tooling-lcov.info --test tests/concepts-tooling.test.mjs",
+    "posttest:coverage": "npm run test:concept-tooling && node -e \"const fs=require('node:fs');fs.appendFileSync('coverage/lcov.info',fs.readFileSync('.concept-tooling-lcov.info'));\""
   },
   "keywords": [
     "plasius",
@@ -54,6 +68,7 @@
   "homepage": "https://github.com/Plasius-LTD/training#readme",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
+    "@plasius/game-runtime": "0.4.0",
     "@types/node": "^25.9.1",
     "@typescript-eslint/eslint-plugin": "^8.73.0",
     "@typescript-eslint/parser": "^8.73.0",
@@ -64,8 +79,8 @@
     "tsup": "^9.0.0",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3",
-    "vitest": "^5.1.1",
-    "vite": "^8.3.8"
+    "vite": "^8.3.8",
+    "vitest": "^5.1.1"
   },
   "publishConfig": {
     "access": "public"

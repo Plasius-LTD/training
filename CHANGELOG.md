@@ -5,10 +5,13 @@ All notable changes to this project will be documented in this file.
 ## Unreleased
 
 - **Added**
-  - (placeholder)
+  - Optional configured concept-study assessment with full-understanding gates,
+    explicit complexity/fundamentality rates and capped exact proposed gains.
+    World evidence, native authority and mastery remain separate (#66).
 
 - **Changed**
-  - (placeholder)
+  - Include public usage/design/legal documentation in the archive; preserve the
+    lazy legacy root and require every coverage metric to meet80%.
 
 - **Fixed**
   - (placeholder)

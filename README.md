@@ -1,5 +1,34 @@
 # @plasius/training
 
+The optional `@plasius/training/concepts` entry provides
+`createTrainingConceptStudyPolicy(policyJson)`. Explicit versioned policy defines
+observable prerequisites, exact required portions, complexity/fundamentality
+gain rows and an integer understanding scale. Only fully understood qualifying
+concepts satisfy the study gate; partial averages and personality do not.
+
+`policy.assess(requestJson, enabled)` defaults disabled. The host supplies the
+stored `harmony.actor.knowledge.enabled` decision and complete, authenticated,
+policy-scoped knowledge from the selected character's exact committed root.
+Study requires the learning facet; experience cannot bypass study of an
+unobservable foundation. Configured positive witness/experience/learning gains
+combine once per facet and are capped with exact integer arithmetic.
+
+An assessed result is a **proposed calculation**. It does not authenticate study,
+grant a spell, alter mastery, change world laws, deduplicate events or publish
+knowledge. The host verifies actual independent evidence/current authority and
+atomically publishes accepted concept outcomes. Correction and recall decay
+remain separate from mastery. Keep policy/assessment metadata private to the
+host; it is not an automatic model or player-facing projection. Rollback stops
+new assessments while preserving accepted understanding and receipt recovery.
+
+The optional entry has no runtime dependencies, clocks, inference or I/O. The
+legacy root remains unchanged. [ADR0004](docs/adrs/adr-0004-concept-study-assessment.md)
+and [TDR0002](docs/tdrs/tdr-0002-concept-study-qualification.md) define its scope.
+This is a candidate API pending release: existing [training65](https://github.com/Plasius-LTD/training/issues/65)
+requires owner disposition of prospective safeguards. The
+[concrete proposal](docs/design/concept-study-release-safeguards.json) is not
+applied and makes no retrospective claim about historical releases.
+
 [![npm version](https://img.shields.io/npm/v/@plasius/training.svg)](https://www.npmjs.com/package/@plasius/training)
 [![Build Status](https://img.shields.io/github/actions/workflow/status/Plasius-LTD/training/ci.yml?branch=main&label=build&style=flat)](https://github.com/Plasius-LTD/training/actions/workflows/ci.yml)
 [![coverage](https://img.shields.io/codecov/c/github/Plasius-LTD/training)](https://codecov.io/gh/Plasius-LTD/training)
